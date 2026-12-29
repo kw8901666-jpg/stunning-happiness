@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Мои ссылки</title>
+<meta name="claude:search" content="Страница ссылок с двумя кнопками: Telegram-канал и партнёрская ссылка на букмекерский сайт, 18+. Тёмный фон и свечение за курсором.">
+<style>
+:root{color-scheme:dark;--bg:#07111d;--fg:#fff;--mut:#9fb0c3;--card:#112236;--acc:#2aa7ff;--gold:#ffcd3c;--ink:#111;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+html,body{margin:0;height:100%}
+body{background:var(--bg);color:var(--fg);font-family:system-ui,sans-serif;display:flex;align-items:center;justify-content:center;overflow-x:hidden}
+#g{position:fixed;left:0;top:0;width:340px;height:340px;margin:-170px;border-radius:50%;background:radial-gradient(circle,var(--acc),transparent 65%);opacity:.35;pointer-events:none;transform:translate(50vw,30vh);transition:transform .15s ease-out}
+main{position:relative;width:min(88%,380px);text-align:center;padding:24px 0}
+h1{font-size:2rem;margin:0 0 8px}p{color:var(--mut)}
+a{display:block;margin:16px 0;padding:18px;border-radius:16px;text-decoration:none;font-weight:700;background:var(--card);color:var(--fg);border:1px solid var(--acc);transition:transform .2s,box-shadow .2s}
+a:hover,a:focus-visible,a:active{transform:translateY(-3px) scale(1.03);box-shadow:0 8px 30px #2aa7ff66}
+a.b{background:var(--gold);color:var(--ink);border-color:var(--gold)}
+body::after{content:"";position:fixed;inset:-50%;z-index:-1;background:radial-gradient(circle at 30% 30%,#1d4ed8aa,transparent 30%),radial-gradient(circle at 70% 60%,#7c3aedaa,transparent 30%),radial-gradient(circle at 45% 75%,#0891b288,transparent 28%);animation:m 12s ease-in-out infinite alternate}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(#ffffff0d 1px,transparent 1px),linear-gradient(90deg,#ffffff0d 1px,transparent 1px);background-size:40px 40px}
+body{position:relative;z-index:0;background:transparent}html{background:var(--bg)}
+@keyframes m{to{transform:translate(8%,-6%) rotate(20deg)}}
+@media(prefers-reduced-motion:reduce){body::after{animation:none}}
+a{font-size:1.2rem}
+small{display:block;color:var(--mut);line-height:1.5}
+</style></head><body>
+<div id="g"></div>
+<main>
+<h1>Привет 👋</h1>
+<p>Подписывайся и следи за новостями</p>
+<a href="https://t.me/+_ilAuqTIX_JiNzc6" target="_blank" rel="noopener">✈️ Канал</a>
+<a class="b" href="https://lkde.cc/ef0f20" target="_blank" rel="noopener sponsored">🎮 Играть</a>
+<small>Вторая кнопка — партнёрская ссылка на ставки: автор может получать вознаграждение. Только 18+. Ставки несут риск потери денег.</small>
+</main>
+<script>
+addEventListener('pointermove',e=>{document.getElementById('g').style.transform=`translate(${e.clientX}px,${e.clientY}px)`});
+</script>
+</body></html>
